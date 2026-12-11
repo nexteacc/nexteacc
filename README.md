@@ -1,26 +1,31 @@
-I build tools for managing information and exploring imagination.
+I believe the next generation of tools has two directions: managing information and exploring imagination.
 
-我做一些管理信息、探索想象力的工具。
+我认为下一个时代的工具，一个是管理信息，一个是探索想象力。
 
-## Current projects · 最近在做
+These are what I've built:
 
-- **[Calci](https://github.com/nexteacc/calci-ios)** — An iPhone keyboard with live dictation and Chinese and English handwriting recognition.
-  支持实时语音转写和中英文手写识别的 iPhone 键盘。
-- **[PickLens · 选款镜](https://github.com/nexteacc/ProductSearch)** — A product research tool for collecting listings and screening candidates by image. In development.
-  采集商品信息、按图片筛选候选款的选品工具，开发中。
+这些是我做的东西：
 
-## Developer tools · 开发者工具
+| |  | for managing information |
+|---|---|---|
+| 🎙️ | [Calci](https://github.com/nexteacc/calci-ios) | An iPhone keyboard with live dictation and Chinese and English handwriting recognition.<br>支持实时语音转写和中英文手写识别的 iPhone 键盘。 |
+| 🔍 | [PickLens · 选款镜](https://github.com/nexteacc/ProductSearch) | Collect product listings and screen candidates by image. In development.<br>采集商品信息、按图片筛选候选款的选品工具，开发中。 |
+| 📰 | [DigestDesk](https://github.com/nexteacc/digestdesk) | Your everyday personal newspaper, aggregating Substack, YouTube, RSS and more.<br>你的每日个人报纸，聚合 Substack、YouTube、RSS 等内容源。 |
 
-- **[Codex Beacon](https://github.com/nexteacc/codex-beacon)** — macOS sound and Touch Bar notifications for Codex permission requests and completed tasks.
-  在 Codex 请求授权或完成任务时，通过 macOS 声音和 Touch Bar 提醒。
-- **[serve-sim x86_64 Mac Patch](https://github.com/nexteacc/serve-sim-x86_64-mac-patch)** — Stream and control the iOS Simulator from the Codex in-app browser on Intel Macs.
-  在 Intel Mac 上通过 Codex 内置浏览器查看和操作 iOS 模拟器。
+| |  | others |
+|---|---|---|
+| 🧩 | [Tab Tab](https://github.com/nexteacc/TabTab) | Browser extension for managing your browser tabs.<br>浏览器插件，管理你的浏览器 Tab 标签。 |
+| ✍️ | [TypeGenAI](https://github.com/nexteacc/typegen) | Add styles to articles like image filters.<br>为文章添加风格，就像给图片加滤镜。 |
 
-## Earlier projects · 早期项目
+| |  | developer tools |
+|---|---|---|
+| 🔔 | [Codex Beacon](https://github.com/nexteacc/codex-beacon) | Codex 本地提醒工具：当 Codex 需要授权或完成任务时，通过 macOS 声音和 Touch Bar 提醒你，适用于命令行和桌面端。<br>A local notifier for Codex permission requests and completed turns, with macOS sounds and Touch Bar states for both CLI and desktop. |
+| 🛠️ | [serve-sim x86_64 Mac Patch](https://github.com/nexteacc/serve-sim-x86_64-mac-patch) | 让 Codex 在 x86_64 Mac 的内置浏览器中流式查看并操作 iOS Simulator。<br>Enable Codex to stream and operate iOS Simulator in the in-app browser on x86_64 Macs. |
 
-- **[DigestDesk](https://github.com/nexteacc/digestdesk)** — A personal newspaper for Substack, YouTube, and RSS.
-  聚合 Substack、YouTube 和 RSS 的个人报纸。
-- **[TypeGen](https://github.com/nexteacc/typegen)** — Writing styles you can apply like photo filters.
-  像给照片加滤镜一样切换文章风格。
-- **[Tab Tab](https://github.com/nexteacc/TabTab)** — A browser extension for managing tabs.
-  管理浏览器标签页的扩展。
+> Exploring tools for information, imagination.
+>
+> 探索信息管理、想象力工具。
+
+<p align="center">
+  <sub>🌐 <a href="https://www.nextbigtoy.com/">NextBigToy</a> · <a href="https://github.com/nexteacc">GitHub</a></sub>
+</p>
